@@ -21,6 +21,6 @@
   "dependencies": {
     "md-to-pdf": "^5.2.5",
     "textlint": "^15.8.0",
-    "textlint-rule-preset-japanese": "^10.0.4"
+    "textlint-rule-preset-japanese": "^10.1.0"
   }
 }
